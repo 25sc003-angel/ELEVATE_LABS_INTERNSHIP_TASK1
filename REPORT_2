@@ -1,18 +1,31 @@
- Nmap network scan of the device with IP address 10.216.106.98. It shows that the target device is active and appears to be running a Microsoft Windows operating system.
-Finding           | Result                       |
-| ----------------- | ---------------------------- |
-| Tool              | Nmap 7.991                   |
-| Target IP         | 10.216.106.98                |
-| Host status       |                              |
-| Response latency  | 0.0014 seconds               |
-| OS identification | Microsoft Windows            |
-| Scan duration     | 19.86 seconds                |
-| Scan type         | SYN scan + service detection |
+THIS IS THE REPORT OF NMAP SCANNING OF A SINGLE IP ADDRESSES . HERE IS THE ANALYSIS OF WHAT I FOUND & LEARNT FROM THE SCANNING .
 
+-> Nmap network scan of the device with IP address 10.216.106.98. 
+-> It shows that the target device is active and appears to be running a Microsoft Windows operating system.
 
+-> Findings & Results :                       
+ Tool              - Nmap 7.991                   
+ Target IP         - 10.216.106.98                
+ Host status       - UP                              
+ Response latency  - 0.0014 seconds               
+ OS identification - Microsoft Windows            
+ Scan duration     - 19.86 seconds                
+ Scan type         - SYN scan + service detection 
 
-The Nmap scan successfully identified an active Windows-based host at IP address 10.216.106.98. The scan detected five open TCP ports: 135, 139, 445, 5357 and 7070, providing information about the network services running on the target system.
+-> Port Status :
+ 135  - Microsoft Windows RPC                     
+ 139  - NetBIOS Session Service                   
+ 445  - Microsoft-DS (SMB-related)                
+ 5357 - Microsoft HTTPAPI                         
+ 7070 - SSL/RealServer (tentative identification) 
 
-The identified services primarily include Windows RPC, NetBIOS and SMB, along with an HTTP service and a service tentatively identified as SSL/RealServer. Additionally, 995 TCP ports were found to be filtered, indicating that the target did not respond to probes on those ports.
+-> Summary & Conclusion : 
 
-Overall, the scan provides an initial overview of the target's network exposure. Further security assessment is required to determine whether any of the exposed services have misconfigurations or security vulnerabilities.
+1. The Nmap scan successfully identified an active Windows-based host at IP address 10.***.***.98. 
+2. The scan detected five open TCP ports: 135, 139, 445, 5357 and 7070.
+3. These ports provides information about the network services running on the target system.
+4. The identified services primarily include Windows RPC, NetBIOS and SMB, along with an HTTP service.
+5. Also a service tentatively identified as SSL/RealServer was found. 
+6. Additionally, 995 TCP ports were found to be filtered, indicating that the target did not respond to probes on those ports.
+7. Overall, the scan provides an initial overview of the target's network exposure.
+8. Further security assessment is required to determine whether any of the exposed services have misconfigurations or security vulnerabilities.
