@@ -1,0 +1,44 @@
+THIS IS THE REPORT OF NMAP SCANNING OF A SUBNET OF 256 IP ADDRESSES . HERE IS THE ANALYSIS OF WHAT I FOUND & LEARNT FROM THE SCANNING . 
+
+The purpose of the scan was to identify active devices within the specified network, examine their TCP ports, and identify the services running on those ports.
+
+The scan used:
+
+* SYN Scan (-sS) – to examine TCP ports.
+* Service Version Detection (-sV) – to identify services and their versions.
+* Timing (-T4) – to perform the scan at a faster rate.
+* Verbose Mode (-v) – to display additional scan information.
+
+Key findings:
+
+The scan identified several active hosts within the network.
+One of the particular IP addresses  10.***.***.98, had five open TCP ports:
+-> Ports & Service detected :                        
+ 135  - Microsoft Windows RPC                     
+ 139  - NetBIOS Session Service                   
+ 445  - Microsoft-DS (SMB-related)                
+ 5357 - Microsoft HTTPAPI                         
+ 7070 - SSL/RealServer (tentative identification) 
+
+This Nmap scan also identified Windows as the operating system associated with this host.
+
+Another host also showed an open port:
+* Host: 10.***.***.**
+* Port: 53/tcp
+
+Port Status :
+
+The scan mainly reported three port states:
+* Open: A service is actively accepting connections on that port.
+* Closed: The device is reachable, but no service is listening on that port.
+* Filtered: Nmap could not determine whether the port was open or closed because responses were blocked or unavailable.
+
+Most of the other scanned ports were either filtered or closed.
+
+Conclusion : 
+
+-> The Nmap scan covered 256 IP addresses, and all 256 were reported as active. 
+-> Two hosts displayed open TCP ports in the scan results.
+-> The scan provides a useful overview of network devices, exposed services and port availability. 
+-> However, it does not independently establish whether any device is vulnerable or compromised.
+-> Overall, this scan is an initial network reconnaissance exercise that helps identify active hosts and understand the services exposed within the scanned network.
