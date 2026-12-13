@@ -5,7 +5,7 @@ THIS IS THE REPORT OF NMAP SCANNING OF A SINGLE IP ADDRESSES . HERE IS THE ANALY
 
 -> Findings & Results :                       
  Tool              - Nmap 7.991                   
- Target IP         - 10.216.106.98                
+ Target IP         - 10.***.***.98                
  Host status       - UP                              
  Response latency  - 0.0014 seconds               
  OS identification - Microsoft Windows            
